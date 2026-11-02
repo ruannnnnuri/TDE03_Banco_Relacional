@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Banco_Relacional.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Banco_Relacional.Views"
+    Title="Banco_Relacional">
+
+    <ShellContent
+        ContentTemplate="{DataTemplate local:Menu}"
+        Route="Menu" />
+
+</Shell>

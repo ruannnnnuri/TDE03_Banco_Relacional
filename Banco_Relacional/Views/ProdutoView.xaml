@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Banco_Relacional.Views.ProdutoView">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+            <Label Text="Cadastro de Produtos"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+            
+            <Label Text="Nome:"
+                   FontSize="18"/>
+            <Entry x:Name="txNome"
+                   Placeholder="Digite o nome..."/>
+            
+            <Label Text="Tipo:"
+                   FontSize="18"/>
+            <Entry x:Name="txTipo"
+                   Placeholder="Digite o tipo..."/>
+            
+            <Label Text="Preço:"
+                   FontSize="18"/>
+            <Entry x:Name="txPreco"
+                   Placeholder="Digite o preço..."
+                   Keyboard="Numeric"/>
+
+            <Label Text="Quantidade no Estoque:"
+                   FontSize="18"/>
+            <Entry x:Name="txQtd"
+                   Placeholder="Digite a quantidade..."
+                   Keyboard="Numeric"/>
+
+            <Button x:Name="btCadastrarProduto"
+                    Text="Cadastrar"
+                    HorizontalOptions="Fill"
+                    Margin="0,10,0,0"
+                    Clicked="btCadastrarProduto_Clicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

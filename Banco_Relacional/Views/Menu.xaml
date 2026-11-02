@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Banco_Relacional.Views.Menu">
+
+    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Padding="20" Spacing="10">
+        <Label
+            Text="Menu"
+            FontSize="24"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+        <Button
+            x:Name="btClientes"
+            Text="Cadastro de Clientes"
+            Clicked="btClientes_Clicked" />
+        <Button
+            x:Name="btProdutos"
+            Text="Cadastro de Produtos"
+            Clicked="btProdutos_Clicked"/>
+        <Button
+            x:Name="btVendas"
+            Text="Cadastro de Vendas"
+            Clicked="btVendas_Clicked"/>
+        <Button
+            x:Name="Estoque"
+            Text="Gerenciar Estoque"
+            Clicked="Estoque_Clicked"/>
+    </VerticalStackLayout>
+    
+</ContentPage>
