@@ -16,9 +16,9 @@ namespace Banco_Relacional
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
                 })
                 .Services
-                    .AddSingleton<ClienteService>()
                     .AddSingleton<ProdutoService>()
-                    .AddSingleton<CompraService>();
+                    .AddSingleton<CompraService>()
+                    .AddSingleton<ClienteService>();
 #if DEBUG
             builder.Logging.AddDebug();
 #endif

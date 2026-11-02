@@ -70,9 +70,6 @@
 	</ItemGroup>
 
 	<ItemGroup>
-	  <Compile Update="Views\EstoqueView.xaml.cs">
-	    <DependentUpon>EstoqueView.xaml</DependentUpon>
-	  </Compile>
 	  <Compile Update="Views\ProdutoView.xaml.cs">
 	    <DependentUpon>ProdutoView.xaml</DependentUpon>
 	  </Compile>
@@ -82,22 +79,31 @@
 	  <Compile Update="Views\CompraView.xaml.cs">
 	    <DependentUpon>CompraView.xaml</DependentUpon>
 	  </Compile>
+	  <Compile Update="Views\SelecProdutoView.xaml.cs">
+	    <DependentUpon>SelecProdutoView.xaml</DependentUpon>
+	  </Compile>
 	</ItemGroup>
 
 	<ItemGroup>
 	  <MauiXaml Update="Views\ClienteView.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
-	  <MauiXaml Update="Views\ProdutoView.xaml">
+	  <MauiXaml Update="Views\HistoricoView.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
-	  <MauiXaml Update="Views\EstoqueView.xaml">
+	  <MauiXaml Update="Views\ProdutoView.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
 	  <MauiXaml Update="Views\Menu.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
 	  <MauiXaml Update="Views\CompraView.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="Views\SelecClienteView.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="Views\SelecProdutoView.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
 	</ItemGroup>

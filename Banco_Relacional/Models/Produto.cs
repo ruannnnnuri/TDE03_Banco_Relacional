@@ -1,8 +1,5 @@
 ﻿using SQLite;
 using SQLiteNetExtensions.Attributes;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Banco_Relacional.Models
 {
@@ -19,7 +16,7 @@ namespace Banco_Relacional.Models
         public decimal Preco { get; set; }
         public int QtdEstoque { get; set; }
 
-        [ManyToMany(typeof(ItemCompra))]
+        [OneToMany]
         public List<ItemCompra> ItensCompra {  get; set; }
 
     }

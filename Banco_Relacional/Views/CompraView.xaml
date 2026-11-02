@@ -4,44 +4,54 @@
              x:Class="Banco_Relacional.Views.CompraView">
 
     <VerticalStackLayout Padding="20" Spacing="10">
-        <HorizontalStackLayout Spacing="5">
+        <Label Text="Cliente:"
+               FontSize="18"
+               FontAttributes="Bold"/>
+        <Grid ColumnDefinitions="*, 100">
             <Entry x:Name="txCliente"
-                   IsReadOnly="True"/>
+                   IsReadOnly="True"
+                   Grid.Column="0"/>
             <Button x:Name="btSelecionarCliente"
                     Text="Selecionar"
-                    Clicked="btSelecionarCliente_Clicked"/>
-        </HorizontalStackLayout>
+                    Clicked="btSelecionarCliente_Clicked"
+                    Grid.Column="1"/>
+        </Grid>
         
         <Label x:Name="txValorTotal"
                 Text="Valor Total: 0,00"/>
         <Button x:Name="btAddProduto"
                 Text="Adicionar Produto"
                 Clicked="btAddProduto_Clicked"/>
+        <Button x:Name="btFinalizarCompra"
+                Text="Finalizar Compra"
+                Clicked="btFinalizarCompra_Clicked"/>
         <ScrollView>
-            <CollectionView x:Name="lvListaItens"
-                            HorizontalOptions="Start">
-                <CollectionView.Header>
-                    <Grid ColumnDefinitions="*,50,150" HorizontalOptions="Fill"
-                            BackgroundColor="DarkGray">
-                        <Label Grid.Column="0" Text="Produto" FontAttributes="Bold" FontSize="17"/>
-                        <Label Grid.Column="1" Text="Qtd" FontAttributes="Bold" FontSize="17"/>
-                        <Label Grid.Column="2" Text="Valor Unitário" FontAttributes="Bold" FontSize="17"/>
-                    </Grid>
-                </CollectionView.Header>
-
-                <CollectionView.ItemTemplate>
-                    <DataTemplate>
-                        <Grid ColumnDefinitions="30,150,150" 
-                                HorizontalOptions="Start" Padding="5">
-                            <Label Grid.Column="0" Text="{Binding Nome}"/>
-                            <Entry Grid.Column="1" x:Name="txQtdItem" Text="1"
-                                   Keyboard="Numeric" TextChanged="txQtdItem_TextChanged"/>
-                            <Label Grid.Column="2" Text="{Binding ValorParcial}"/>
+            <RefreshView x:Name="refreshView"
+             Refreshing="refreshView_Refreshing">
+                
+                <CollectionView x:Name="lvListaItens"
+                                HorizontalOptions="Start">
+                    <CollectionView.Header>
+                        <Grid ColumnDefinitions="*,50,150" HorizontalOptions="Fill"
+                                BackgroundColor="DarkGray">
+                            <Label Grid.Column="0" Text="Produto" FontAttributes="Bold" FontSize="17"/>
+                            <Label Grid.Column="1" Text="Qtd" FontAttributes="Bold" FontSize="17"/>
+                            <Label Grid.Column="2" Text="Valor Unitário" FontAttributes="Bold" FontSize="17"/>
                         </Grid>
-                    </DataTemplate>
-                </CollectionView.ItemTemplate>
+                    </CollectionView.Header>
 
-            </CollectionView>
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid ColumnDefinitions="*,50,150" HorizontalOptions="Fill" Padding="5">
+                                <Label Grid.Column="0" Text="{Binding Produto.Nome}"/>
+                                <Label Grid.Column="1" Text="{Binding Quantidade}"/>
+                                <Label Grid.Column="2" Text="{Binding ValorParcial}"/>
+                            </Grid>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+                
+            </RefreshView>
         </ScrollView>
 
 

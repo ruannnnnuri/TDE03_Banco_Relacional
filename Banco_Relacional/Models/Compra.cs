@@ -7,16 +7,16 @@ namespace Banco_Relacional.Models
     {
         [PrimaryKey, AutoIncrement]
         public int Id { get; set; }
-        public DateTime Data = DateTime.Now;
+        public DateTime Data { get; set; }
         public decimal Valor { get; set; }
 
         [ForeignKey(typeof(Cliente))]
         public int ClienteId { get; set; }
 
-        [ManyToOne]
+        [ManyToOne(CascadeOperations = CascadeOperation.CascadeRead)]
         public Cliente Cliente { get; set; }
 
-        [ManyToMany(typeof(ItemCompra))]
+        [OneToMany(CascadeOperations = CascadeOperation.CascadeInsert | CascadeOperation.CascadeRead)]
         public List<ItemCompra> ItensCompra { get; set; }
     }
 }

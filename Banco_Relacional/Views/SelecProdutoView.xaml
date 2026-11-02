@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Banco_Relacional.Views.SelecProdutoView">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+            <Label Text="Seleção de Produtos"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"/>
+
+            <CollectionView x:Name="svListaProdutos" SelectionMode="Single">
+                <CollectionView.Header>
+                    <Grid ColumnDefinitions="150,*,50,50" HorizontalOptions="Fill"
+                          BackgroundColor="DarkGray">
+                        <Label Grid.Column="0" Text="Nome" FontAttributes="Bold" FontSize="17"/>
+                        <Label Grid.Column="1" Text="Tipo" FontAttributes="Bold" FontSize="17"/>
+                        <Label Grid.Column="2" Text="Preço" FontAttributes="Bold" FontSize="17"/>
+                        <Label Grid.Column="3" Text="Qtd" FontAttributes="Bold" FontSize="17"/>
+                    </Grid>
+                </CollectionView.Header>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid ColumnDefinitions="150,*,50,50" 
+                              HorizontalOptions="Fill" Padding="5">
+                            <Label Grid.Column="0" Text="{Binding Nome}"/>
+                            <Label Grid.Column="1" Text="{Binding Tipo}"/>
+                            <Label Grid.Column="2" Text="{Binding Preco}"/>
+                            <Label Grid.Column="3" Text="{Binding QtdEstoque}"/>
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+            
+            <Entry x:Name="txQuantidade"
+                   Placeholder="Digite a quantidade..."
+                   Keyboard="Numeric"/>
+
+            <Button x:Name="btSelecionarProduto"
+                Text="Selecionar Produto"
+                Clicked="btSelecionarProduto_Clicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -22,9 +22,9 @@
             Text="Cadastro de Vendas"
             Clicked="btVendas_Clicked"/>
         <Button
-            x:Name="Estoque"
-            Text="Gerenciar Estoque"
-            Clicked="Estoque_Clicked"/>
+            x:Name="btHistorico"
+            Text="Histórico de Compras"
+            Clicked="btHistorico_Clicked"/>
     </VerticalStackLayout>
     
 </ContentPage>

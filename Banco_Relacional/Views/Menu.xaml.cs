@@ -2,7 +2,7 @@ namespace Banco_Relacional.Views;
 
 public partial class Menu : ContentPage
 {
-	public Menu()
+    public Menu()
 	{
 		InitializeComponent();
 	}
@@ -22,8 +22,8 @@ public partial class Menu : ContentPage
         await Navigation.PushAsync(new CompraView());
     }
 
-    private async void Estoque_Clicked(object sender, EventArgs e)
+    private async void btHistorico_Clicked(object sender, EventArgs e)
     {
-        await Navigation.PushAsync(new EstoqueView());
+        await Navigation.PushAsync(new HistoricoView());
     }
 }
